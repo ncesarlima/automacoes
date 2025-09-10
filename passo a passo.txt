@@ -1,0 +1,15 @@
+--deletar a pasta env
+
+--instalar um novo env
+python -m venv env
+
+--ativar no power shell caso dê algum bloqueio
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+--ativar o ambiente virtual
+.\env\Scripts\Activate
+
+--instalar requirements
+python -m pip install -r requirements.txt
+
+
